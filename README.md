@@ -1,15 +1,17 @@
 # Anwer Almolsi
 
-I'm a final-year cybersecurity student based in Yemen. I work on security investigations in simulated environments and use Python to explore how we can detect AI-generated Arabic speech.
+I'm a final-year cybersecurity student in Yemen. I investigate simulated incidents, build Python tools for Windows triage and study Arabic speech deepfakes.
 
 ## Projects and labs
 
-1. **[SOC attack simulation](https://github.com/anweralialmolsi-oss/SOC-Attack-Simulation)** · I led a university lab that connected Splunk alerts to n8n workflows and tested automated containment and rollback. [Watch the demo](https://www.linkedin.com/feed/update/urn:li:activity:7504978284011732992/).
-2. **[Cybersecurity labs](https://github.com/anweralialmolsi-oss/Cybersecurity-Labs)** · Eight SOCSimulator investigations across 56 tasks, covering phishing, session hijacking, cloud identity and network incidents.
-3. **[WinDFIR Triage](https://github.com/anweralialmolsi-oss/WinDFIR-Triage)** · A Python tool for Windows incident response with 35 checks and two Arabic PDF reports. Tested with simulated data.
-4. **[VoiceShield](https://github.com/anweralialmolsi-oss/VoiceShield)** · My graduation project on Arabic speech deepfake detection, currently in progress.
-5. **[OpenVPN on pfSense](https://github.com/anweralialmolsi-oss/OpenVPN-pfSense-Lab)** · I configured remote access and verified the tunnel, routing table and negotiated cipher.
-6. **Biometrics labs** · Image preprocessing and face recognition exercises.
+| Project | What you’ll find |
+| --- | --- |
+| **[SOC attack simulation](https://github.com/anweralialmolsi-oss/SOC-Attack-Simulation)** | I led a university lab connecting Splunk alerts to n8n and tested automated containment and rollback. [Watch the demo](https://www.linkedin.com/feed/update/urn:li:activity:7504978284011732992/). |
+| **[Cybersecurity labs](https://github.com/anweralialmolsi-oss/Cybersecurity-Labs)** | Case notes from 8 SOCSimulator investigations covering 56 tasks. [View the illustrated report](https://www.linkedin.com/feed/update/urn:li:activity:7544803596144619520/). |
+| **[WinDFIR Triage](https://github.com/anweralialmolsi-oss/WinDFIR-Triage)** | Python source and tests for 35 Windows checks and two Arabic PDF reports. Tested with simulated data. |
+| **[VoiceShield](https://github.com/anweralialmolsi-oss/VoiceShield)** | An overview of my ongoing graduation research on Arabic speech deepfake detection. |
+| **[OpenVPN on pfSense](https://github.com/anweralialmolsi-oss/OpenVPN-pfSense-Lab)** | A VMware lab comparing what an external observer can see with and without an encrypted tunnel. |
+| **[Biometrics labs](https://github.com/anweralialmolsi-oss/Biometrics-Labs)** | Python coursework notes on image processing, segmentation and mask evaluation using IoU and Dice. |
 
 ## Research focus · VoiceShield
 
