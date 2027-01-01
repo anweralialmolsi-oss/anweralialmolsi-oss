@@ -2,18 +2,20 @@
 
 I'm a final-year cybersecurity student based in Yemen. I work on security investigations in simulated environments and use Python to explore how we can detect AI-generated Arabic speech.
 
-## VoiceShield · Graduation project in progress
+## Projects and labs
+
+1. **[SOC attack simulation](https://github.com/anweralialmolsi-oss/SOC-Attack-Simulation)** · I led a university lab that connected Splunk alerts to n8n workflows and tested automated containment and rollback. [Watch the demo](https://www.linkedin.com/feed/update/urn:li:activity:7504978284011732992/).
+2. **Cybersecurity labs** · I investigated simulated phishing and account takeover incidents, from the first alert to a containment decision.
+3. **WIN** · Windows incident response reporting.
+4. **VoiceShield** · My graduation project on Arabic speech deepfake detection, currently in progress.
+5. **OpenVPN on pfSense** · I configured remote access and verified the tunnel, routing table and negotiated cipher.
+6. **Biometrics labs** · Image preprocessing and face recognition exercises.
+
+## Research focus · VoiceShield
 
 **Can a detector recognize synthetic speech when it encounters a new voice or a generator it hasn't seen before?**
 
 I lead a student team exploring this question across eight Arabic dialects. My current work focuses on preparing the audio data and checking for overlap between training and test sets. I group each original recording with its synthetic versions and use speaker similarity to flag recordings that may belong to the same person.
-
-## Hands-on labs
-
-| Area | What I practiced |
-| --- | --- |
-| SOC investigations | Traced simulated phishing and account takeover incidents from the first alert to a containment decision. |
-| Network security | Configured remote access with OpenVPN on pfSense and checked the tunnel, routing table and negotiated cipher. |
 
 ## Connect
 
