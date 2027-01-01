@@ -1,6 +1,15 @@
-# Anwer Almolsi
+![Anwer Almolsi — Security Operations and Incident Response](https://raw.githubusercontent.com/anweralialmolsi-oss/anweralialmolsi-oss/main/anwer-soc-banner.png)
 
-I'm a final-year cybersecurity student in Yemen. I investigate simulated incidents, build Python tools for Windows triage and study Arabic speech deepfakes.
+I'm Anwer, a final-year cybersecurity student in Yemen seeking **SOC internships and entry-level roles**, including remote opportunities. I investigate simulated incidents and build Python tools for Windows triage.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/anwer-almolsi-23a0ba356/) · [Watch my SOC lab demo](https://www.linkedin.com/feed/update/urn:li:activity:7504978284011732992/) · [Explore my Python code](https://github.com/anweralialmolsi-oss/WinDFIR-Triage/blob/main/win_dfir_triage.py)
+
+## Skills in practice
+
+🔎 **Detection** · Splunk, Sysmon, Suricata  
+⚙️ **Response automation** · Python, n8n, REST APIs  
+🌐 **Network security** · Wireshark, pfSense, OpenVPN  
+🔬 **Research** · Arabic speech deepfake detection, image segmentation
 
 ## Projects and labs
 
@@ -18,9 +27,3 @@ I'm a final-year cybersecurity student in Yemen. I investigate simulated inciden
 **Can a detector recognize synthetic speech when it encounters a new voice or a generator it hasn't seen before?**
 
 I lead a student team exploring this question across eight Arabic dialects. My current work focuses on preparing the audio data and checking for overlap between training and test sets. I group each original recording with its synthetic versions and use speaker similarity to flag recordings that may belong to the same person.
-
-## Connect
-
-I'm open to internships and entry-level opportunities in security operations, including remote roles. I speak Arabic and welcome conversations in Arabic or English.
-
-[Connect with me on LinkedIn](https://www.linkedin.com/in/anwer-almolsi-23a0ba356/)
