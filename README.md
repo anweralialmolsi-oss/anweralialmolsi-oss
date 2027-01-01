@@ -8,7 +8,7 @@ I'm a final-year cybersecurity student based in Yemen. I work on security invest
 2. **[Cybersecurity labs](https://github.com/anweralialmolsi-oss/Cybersecurity-Labs)** · Eight SOCSimulator investigations across 56 tasks, covering phishing, session hijacking, cloud identity and network incidents.
 3. **[WinDFIR Triage](https://github.com/anweralialmolsi-oss/WinDFIR-Triage)** · A Python tool for Windows incident response with 35 checks and two Arabic PDF reports. Tested with simulated data.
 4. **[VoiceShield](https://github.com/anweralialmolsi-oss/VoiceShield)** · My graduation project on Arabic speech deepfake detection, currently in progress.
-5. **OpenVPN on pfSense** · I configured remote access and verified the tunnel, routing table and negotiated cipher.
+5. **[OpenVPN on pfSense](https://github.com/anweralialmolsi-oss/OpenVPN-pfSense-Lab)** · I configured remote access and verified the tunnel, routing table and negotiated cipher.
 6. **Biometrics labs** · Image preprocessing and face recognition exercises.
 
 ## Research focus · VoiceShield
